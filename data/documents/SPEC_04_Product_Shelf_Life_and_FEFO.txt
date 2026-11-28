@@ -1,0 +1,20 @@
+SYNTHETIC DOCUMENT — NOT A REAL KPH PROCEDURE
+Document ID: DOC-SPEC-FEFO-V1
+Family: SPEC-SHELF-LIFE
+Version: 1.0
+Status: ACTIVE
+Source: Simulated KPH Product Quality Spec
+
+Section 1. Shelf life
+Each finished product and raw material has a shelf life in days. Inventory that expires inside the planning horizon cannot be allocated to customer orders.
+Expired quantity is waste and incurs the configured waste cost.
+
+Section 2. Allocation rule
+Allocate available inventory using first-expiry-first-out (FEFO).
+Prefer the batch with the earliest expiration date when storage condition and warehouse compatibility allow it.
+Customer orders marked CRITICAL should be covered before STANDARD orders when material or capacity is short, using the configured backorder penalties rather than a manual override of hard safety constraints.
+
+Section 3. Validation
+A solver result that allocates an expired batch is invalid and must be rejected.
+Do not infer a new shelf-life number from a weak document match. Use the product master data after a planner confirms it.
+This specification is synthetic.

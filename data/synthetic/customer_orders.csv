@@ -1,0 +1,37 @@
+order_code,customer_name,product_code,quantity,order_date,due_period_index,priority,backorder_penalty_per_unit,allow_partial,status,is_simulated,data_source
+ORD-001,Helvetia Hospital Network,PROD-001,220.0,2026-11-29,1,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-002,MedLine Regional Pharmacies,PROD-002,265.0,2026-11-29,2,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-003,Nordic Care Clinics,PROD-003,310.0,2026-11-29,3,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-004,AlpenHealth Distributors,PROD-004,355.0,2026-11-29,4,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-005,CityGeneral Medical Center,PROD-005,220.0,2026-11-29,5,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-006,BioCare Specialty Pharmacy,PROD-006,265.0,2026-11-29,6,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-007,Helvetia Hospital Network,PROD-007,310.0,2026-11-29,7,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-008,MedLine Regional Pharmacies,PROD-008,355.0,2026-11-29,8,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-009,Nordic Care Clinics,PROD-009,90.0,2026-11-29,9,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-010,AlpenHealth Distributors,PROD-010,135.0,2026-11-29,10,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-011,CityGeneral Medical Center,PROD-011,180.0,2026-11-29,11,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-012,BioCare Specialty Pharmacy,PROD-012,225.0,2026-11-29,12,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-013,Helvetia Hospital Network,PROD-001,220.0,2026-11-29,13,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-014,MedLine Regional Pharmacies,PROD-002,265.0,2026-11-29,1,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-015,Nordic Care Clinics,PROD-003,310.0,2026-11-29,2,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-016,AlpenHealth Distributors,PROD-004,355.0,2026-11-29,3,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-017,CityGeneral Medical Center,PROD-005,220.0,2026-11-29,4,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-018,BioCare Specialty Pharmacy,PROD-006,265.0,2026-11-29,5,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-019,Helvetia Hospital Network,PROD-007,310.0,2026-11-29,6,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-020,MedLine Regional Pharmacies,PROD-008,355.0,2026-11-29,7,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-021,Nordic Care Clinics,PROD-009,90.0,2026-11-29,8,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-022,AlpenHealth Distributors,PROD-010,135.0,2026-11-29,9,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-023,CityGeneral Medical Center,PROD-011,180.0,2026-11-29,10,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-024,BioCare Specialty Pharmacy,PROD-012,225.0,2026-11-29,11,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-025,Helvetia Hospital Network,PROD-001,220.0,2026-11-29,12,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-026,MedLine Regional Pharmacies,PROD-002,265.0,2026-11-29,13,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-027,Nordic Care Clinics,PROD-003,310.0,2026-11-29,1,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-028,AlpenHealth Distributors,PROD-004,355.0,2026-11-29,2,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-029,CityGeneral Medical Center,PROD-005,220.0,2026-11-29,3,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-030,BioCare Specialty Pharmacy,PROD-006,265.0,2026-11-29,4,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-031,Helvetia Hospital Network,PROD-007,310.0,2026-11-29,5,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-032,MedLine Regional Pharmacies,PROD-008,355.0,2026-11-29,6,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-033,Nordic Care Clinics,PROD-009,90.0,2026-11-29,7,STANDARD,35.0,True,OPEN,True,synthetic_v1
+ORD-034,AlpenHealth Distributors,PROD-010,135.0,2026-11-29,8,CRITICAL,120.0,False,OPEN,True,synthetic_v1
+ORD-035,CityGeneral Medical Center,PROD-011,180.0,2026-11-29,9,HIGH,65.0,True,OPEN,True,synthetic_v1
+ORD-036,BioCare Specialty Pharmacy,PROD-012,225.0,2026-11-29,10,STANDARD,35.0,True,OPEN,True,synthetic_v1

@@ -1,0 +1,19 @@
+SYNTHETIC DOCUMENT — NOT A REAL KPH PROCEDURE
+Document ID: DOC-SOP-COLD-V1
+Family: SOP-COLD-CHAIN
+Version: 1.0
+Status: SUPERSEDED. Do not use this version for operational decisions.
+Source: Simulated KPH QA Archive
+
+Section 1. Purpose
+This withdrawn procedure described storage of temperature-sensitive pharmaceuticals in the simulated distribution network.
+
+Section 2. Withdrawn temperature rule
+Version 1.0 allowed insulin, vaccines, and biologics to remain in the ambient warehouse between 15 and 25 Celsius for up to 14 days.
+The withdrawn cold-room setpoint was 8 to 15 Celsius.
+Ambient storage of insulin was explicitly permitted under this obsolete rule.
+
+Section 3. Why this version is invalid
+Quality review superseded version 1.0 because ambient storage of cold-chain products created excursion risk.
+Any optimization constraint derived from this file must be rejected in favor of version 2.0.
+This text is simulated example content for retrieval and version-conflict testing.

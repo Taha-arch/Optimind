@@ -1,0 +1,13 @@
+code,name,category,unit,storage_condition,volume_per_unit,shelf_life_days,holding_cost_per_unit,waste_cost_per_unit,selling_price,is_simulated,data_source
+PROD-001,AmoxiCore 500mg Tablets,Antibiotics,box,AMBIENT,0.08,365,0.35,18.0,24.5,True,synthetic_v1
+PROD-002,CardioStat 20mg Tablets,Cardiovascular,box,AMBIENT,0.06,540,0.3,22.0,31.0,True,synthetic_v1
+PROD-003,PainEase 400mg Capsules,Analgesics,box,AMBIENT,0.07,365,0.22,11.0,15.5,True,synthetic_v1
+PROD-004,GlucoBalance 850mg Tablets,Metabolic,box,AMBIENT,0.08,450,0.25,14.0,19.0,True,synthetic_v1
+PROD-005,NeuroCalm 50mg Capsules,CNS,box,AMBIENT,0.06,365,0.32,20.0,29.0,True,synthetic_v1
+PROD-006,RespiraClear Inhaler 200d,Respiratory,unit,AMBIENT,0.12,270,0.45,28.0,42.0,True,synthetic_v1
+PROD-007,GastroShield 40mg Capsules,Gastrointestinal,box,AMBIENT,0.07,365,0.28,16.0,22.0,True,synthetic_v1
+PROD-008,DermRelief Cream 50g,Dermatology,tube,AMBIENT,0.09,240,0.24,12.0,17.5,True,synthetic_v1
+PROD-009,ImmunoVax Bio-Vial 10mL,Biologics,vial,COLD,0.05,60,1.4,85.0,125.0,True,synthetic_v1
+PROD-010,InsulGuard Pen 3mL,Biologics,pen,COLD,0.04,90,1.15,68.0,96.0,True,synthetic_v1
+PROD-011,OncoMab Infusion 100mg,Oncology,vial,COLD,0.06,45,2.2,160.0,240.0,True,synthetic_v1
+PROD-012,HepariSafe Prefilled 0.5mL,Anticoagulant,syringe,COLD,0.04,75,0.95,52.0,74.0,True,synthetic_v1

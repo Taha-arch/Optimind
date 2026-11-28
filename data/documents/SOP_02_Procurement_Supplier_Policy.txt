@@ -1,0 +1,23 @@
+SYNTHETIC DOCUMENT — NOT A REAL KPH PROCEDURE
+Document ID: DOC-POL-PROC-V1
+Family: POL-PROCUREMENT
+Version: 1.0
+Status: ACTIVE
+Source: Simulated KPH Procurement Guidelines
+
+Section 1. Purchasing rules
+Supplier minimum order quantities are mandatory. A purchase below the contract MOQ is not allowed.
+Supplier lead time is counted in calendar days from purchase-order release until the material is available for production.
+The purchasing budget is a hard constraint. Planned procurement spend must not exceed available cash.
+Expedited procurement is optional, costs more, and requires explicit human approval. The system must not issue a purchase order by itself.
+
+Section 2. Named suppliers in the simulated network
+Supplier A (code SUP-001, AlphaChem Pharma APIs) is the primary API source. Standard lead time is contractual. A stated delay, such as two extra days, must be modeled as an increase in lead time and then re-optimized. Do not edit the baseline scenario in place.
+Supplier B (code SUP-002) supplies cold biologics and must be received into a cold zone.
+Supplier E (code SUP-005, RapidBackup APIs) is the backup source when Supplier A is late, subject to price, MOQ, and budget.
+
+Section 3. Disruption handling
+If Supplier A will deliver a raw material two days late, create an alternative scenario with supplier_lead_time_delta for SUP-001 equal to 2.
+Compare the alternative plan with the baseline on cost, service level, production, and unfulfilled demand.
+A price increase is modeled with a material price multiplier. A supplier outage is modeled by disabling that supplier code.
+This policy is simulated example content.

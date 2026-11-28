@@ -1,0 +1,19 @@
+code,name,material_type,unit,storage_condition,volume_per_unit,shelf_life_days,holding_cost_per_unit,waste_cost_per_unit,standard_cost,is_simulated,data_source
+MAT-001,Amoxicillin Trihydrate API,API,kg,AMBIENT,0.04,365,0.4,45.0,48.0,True,synthetic_v1
+MAT-002,Atorvastatin Calcium API,API,kg,AMBIENT,0.04,365,0.55,62.0,65.0,True,synthetic_v1
+MAT-003,Ibuprofen Micronized API,API,kg,AMBIENT,0.05,365,0.25,24.0,26.0,True,synthetic_v1
+MAT-004,Metformin HCl API,API,kg,AMBIENT,0.05,365,0.22,20.0,22.0,True,synthetic_v1
+MAT-005,Pregabalin API,API,kg,AMBIENT,0.04,365,0.5,58.0,60.0,True,synthetic_v1
+MAT-006,Salbutamol Aerosol API,API,kg,AMBIENT,0.04,270,0.6,70.0,72.0,True,synthetic_v1
+MAT-007,Omeprazole Pellets API,API,kg,AMBIENT,0.04,300,0.42,46.0,48.0,True,synthetic_v1
+MAT-008,Hydrocortisone Base API,API,kg,AMBIENT,0.04,300,0.35,38.0,40.0,True,synthetic_v1
+MAT-009,Recombinant Antigen Bulk,API,L,COLD,0.08,30,2.5,240.0,260.0,True,synthetic_v1
+MAT-010,Insulin Glargine Bulk,API,L,COLD,0.07,45,2.1,200.0,215.0,True,synthetic_v1
+MAT-011,Monoclonal Antibody Bulk,API,L,COLD,0.08,25,3.2,380.0,410.0,True,synthetic_v1
+MAT-012,Enoxaparin Sodium Bulk,API,L,COLD,0.06,40,1.8,150.0,165.0,True,synthetic_v1
+MAT-013,Microcrystalline Cellulose,EXCIPIENT,kg,AMBIENT,0.06,730,0.08,5.0,6.0,True,synthetic_v1
+MAT-014,Gelatin Empty Capsules,EXCIPIENT,unit,AMBIENT,0.02,730,0.03,2.0,0.8,True,synthetic_v1
+MAT-015,PVC/Alu Blister Foil,PACKAGING,unit,AMBIENT,0.02,730,0.04,2.5,1.1,True,synthetic_v1
+MAT-016,Sterile Type-I Glass Vials,PACKAGING,unit,AMBIENT,0.03,900,0.06,4.0,1.8,True,synthetic_v1
+MAT-017,Cold-Chain Stabilizer Buffer,EXCIPIENT,L,COLD,0.05,60,0.7,35.0,32.0,True,synthetic_v1
+MAT-018,Printed Folding Cartons,PACKAGING,unit,AMBIENT,0.02,900,0.02,1.2,0.5,True,synthetic_v1

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment & Local Data
+.env
+*.db
+*.sqlite
+data/chroma/
+data/uploads/
+!data/synthetic/*.csv
+!data/documents/*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

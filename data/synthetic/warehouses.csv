@@ -1,0 +1,4 @@
+code,name,location,transport_cost_per_unit,is_simulated,data_source
+WH-01,Central GMP Distribution Hub,Zurich-North,0.45,True,synthetic_v1
+WH-02,Regional Pharma Fulfillment Center,Basel-East,0.6,True,synthetic_v1
+WH-03,Cold-Chain Biologics Vault,Geneva-BioPark,0.85,True,synthetic_v1

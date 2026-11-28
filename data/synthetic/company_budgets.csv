@@ -1,0 +1,2 @@
+code,total_purchasing_budget,currency,horizon_days,is_simulated,data_source
+DEFAULT-7D,145000.0,USD,14,True,synthetic_v1

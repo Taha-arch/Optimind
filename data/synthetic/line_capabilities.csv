@@ -1,0 +1,15 @@
+line_code,product_code,production_rate_per_hour,production_cost_per_unit,setup_cost,is_simulated,data_source
+LINE-01,PROD-001,120.0,4.2,260.0,True,synthetic_v1
+LINE-01,PROD-002,140.0,4.8,280.0,True,synthetic_v1
+LINE-01,PROD-004,130.0,3.6,240.0,True,synthetic_v1
+LINE-02,PROD-001,95.0,4.8,300.0,True,synthetic_v1
+LINE-02,PROD-003,130.0,3.1,210.0,True,synthetic_v1
+LINE-02,PROD-005,110.0,4.5,250.0,True,synthetic_v1
+LINE-02,PROD-007,115.0,3.9,230.0,True,synthetic_v1
+LINE-03,PROD-006,80.0,6.2,320.0,True,synthetic_v1
+LINE-03,PROD-008,110.0,3.4,200.0,True,synthetic_v1
+LINE-03,PROD-003,90.0,3.8,240.0,True,synthetic_v1
+LINE-04,PROD-009,65.0,16.5,520.0,True,synthetic_v1
+LINE-04,PROD-010,85.0,12.0,450.0,True,synthetic_v1
+LINE-04,PROD-011,50.0,28.0,650.0,True,synthetic_v1
+LINE-04,PROD-012,90.0,10.5,420.0,True,synthetic_v1

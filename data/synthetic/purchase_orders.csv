@@ -1,0 +1,5 @@
+po_code,supplier_code,raw_material_code,quantity,unit_price,order_period_index,confirmed_quantity,expected_arrival_period_index,status,is_simulated,data_source
+PO-1001,SUP-001,MAT-001,120.0,46.0,-1,120.0,1,IN_TRANSIT,True,synthetic_v1
+PO-1002,SUP-002,MAT-009,20.0,255.0,-1,20.0,1,IN_TRANSIT,True,synthetic_v1
+PO-1003,SUP-003,MAT-015,1800.0,1.05,-1,1800.0,2,IN_TRANSIT,True,synthetic_v1
+PO-1004,SUP-006,MAT-011,15.0,395.0,-1,10.0,2,IN_TRANSIT,True,synthetic_v1

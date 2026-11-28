@@ -1,0 +1,7 @@
+code,name,region,reliability_score,on_time_rate,payment_terms_days,is_active,is_simulated,data_source
+SUP-001,Supplier A - AlphaChem Pharma APIs,EU-Central,0.96,0.95,30,True,True,synthetic_v1
+SUP-002,Supplier B - BioVector Cold Biologics,EU-North,0.94,0.92,45,True,True,synthetic_v1
+SUP-003,Supplier C - MedPack Sterile Containers,Domestic,0.98,0.97,30,True,True,synthetic_v1
+SUP-004,Supplier D - SyntheCore Excipients,Asia-Pacific,0.89,0.87,60,True,True,synthetic_v1
+SUP-005,Supplier E - RapidBackup APIs,EU-West,0.91,0.9,15,True,True,synthetic_v1
+SUP-006,Supplier F - CryoPure Reagents,North America,0.93,0.91,30,True,True,synthetic_v1

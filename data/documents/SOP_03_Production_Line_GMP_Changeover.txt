@@ -1,0 +1,22 @@
+SYNTHETIC DOCUMENT — NOT A REAL KPH PROCEDURE
+Document ID: DOC-SOP-PROD-V1
+Family: SOP-PRODUCTION
+Version: 1.0
+Status: ACTIVE
+Source: Simulated KPH Manufacturing SOP
+
+Section 1. Line assignment
+A production line may manufacture only products listed in its capability matrix.
+Daily output cannot exceed regular hours multiplied by the production rate, plus optional overtime up to the configured overtime cap.
+Setup cost applies when a line starts a product in a period.
+Overtime is optional and is more expensive than regular time. It is not a silent relaxation of the capacity constraint.
+
+Section 2. Changeover
+A product changeover requires cleaning before the next product starts.
+The optimizer may assign compatible products. It must not assign a product to an incompatible line.
+If a production line becomes unavailable, disable that line code and solve again. Do not invent a feasible schedule when the solver reports INFEASIBLE.
+
+Section 3. What this system does not do
+This decision-support system does not release pharmaceutical batches, change quality-control rules, or write a live production schedule to plant equipment.
+Human approval is required before any recommendation is treated as an approved plan.
+This procedure is synthetic.

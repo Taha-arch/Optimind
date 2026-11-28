@@ -1,0 +1,24 @@
+SYNTHETIC DOCUMENT — NOT A REAL KPH PROCEDURE
+Document ID: DOC-SOP-COLD-V2
+Family: SOP-COLD-CHAIN
+Version: 2.0
+Status: ACTIVE. This version supersedes SOP-COLD-CHAIN version 1.0.
+Source: Simulated KPH QA Manual
+
+Section 1. Purpose
+Define storage requirements for cold-chain pharmaceuticals in the simulated KPH network.
+Retrieved statements from this file are decision-support references. They are not automatic optimization constraints until a planner validates them.
+
+Section 2. Active temperature rule
+Cold-chain products, including insulin, vaccines, and biologics, must be stored between 2 and 8 Celsius.
+Insulin must not be stored at ambient warehouse temperature.
+The cold room setpoint is 5 Celsius with an allowable range of 2 to 8 Celsius.
+Excursions above 8 Celsius require quarantine and quality review before the batch can be allocated to a customer order.
+
+Section 3. Capacity
+Cold storage zone capacity is a hard limit. Do not place additional cold-chain inventory into a zone that is already full.
+Ambient zones must not be used as a substitute for cold storage.
+
+Section 4. Conflict note
+If version 1.0 and version 2.0 are both retrieved, version 2.0 is the active rule and version 1.0 is superseded.
+This document is synthetic and does not describe a real KPH facility.

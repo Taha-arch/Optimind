@@ -1,0 +1,5 @@
+priority,rule,deadline_policy,penalty_note
+CRITICAL,Hospital and emergency orders,Must be planned against the requested delivery period,Highest backorder penalty in the simulated network
+HIGH,Pharmacy chain replenishment,Late fulfillment is allowed only with the configured penalty,Medium backorder penalty
+STANDARD,Clinic replenishment,Partial fulfillment is allowed when the order flag allow_partial is true,Lower backorder penalty
+INFO,Simulated SLA table,This CSV is synthetic example content and not a live carrier contract,Do not execute shipments from this file

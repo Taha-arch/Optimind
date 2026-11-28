@@ -1,0 +1,6 @@
+warehouse_code,code,storage_condition,capacity_volume,is_simulated,data_source
+WH-01,WH01-AMB,AMBIENT,1200.0,True,synthetic_v1
+WH-01,WH01-CLD,COLD,320.0,True,synthetic_v1
+WH-02,WH02-AMB,AMBIENT,900.0,True,synthetic_v1
+WH-02,WH02-CLD,COLD,200.0,True,synthetic_v1
+WH-03,WH03-CLD,COLD,500.0,True,synthetic_v1

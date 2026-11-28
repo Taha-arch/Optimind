@@ -1,0 +1,5 @@
+code,name,line_type,regular_hours_per_day,max_overtime_hours_per_day,overtime_cost_per_hour,is_active,is_simulated,data_source
+LINE-01,High-Speed Tablet Press A,SOLID_TABLET,16.0,4.0,140.0,True,True,synthetic_v1
+LINE-02,Encapsulation & Blister Line B,CAPSULE_SOLID,16.0,4.0,130.0,True,True,synthetic_v1
+LINE-03,Topical & Inhalation Line C,SEMISOLID_DEVICE,14.0,3.0,120.0,True,True,synthetic_v1
+LINE-04,Aseptic Cold-Fill Biologics Line D,STERILE_COLD,16.0,4.0,210.0,True,True,synthetic_v1

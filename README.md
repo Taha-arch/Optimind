@@ -270,3 +270,5 @@ docker-compose.yml         Local PostgreSQL, Redis, backend, and frontend
 - [Agentic investigation engine](docs/INVESTIGATION_ENGINE.md)
 - [Development roadmap](docs/DEVELOPMENT_ROADMAP.md)
 - [Implementation progress](docs/PROGRESS.md)
+
+## created by Taha El atoui : taha.elatoui.03@gmail.com
